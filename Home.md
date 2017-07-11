@@ -12,4 +12,4 @@ TabInOut is a tool written in Python programming language. It was developed as a
 
 All developed materials are free and open source to use as they are. Author assumes or undertakes NO LIABILITY for any loss or damage suffered as a result of the use, misuse or reliance on the information and tools of this project.
 
-Also, author does not provide any kind of free support.
+Also, author does not provide any kind of free support. Consulting and paid support may be negotiable.
