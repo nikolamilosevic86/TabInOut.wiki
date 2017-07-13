@@ -30,6 +30,14 @@ The program pipeline should include the following:
 
 The pipeline facilitates information extraction process from PMC or DailyMed XML documents to the final stage when the information is extracted and stored in the database in the structured format that can be easily queried.
 
+# TabInOut wizard workflow
+
+The flow of the wizard views is presented in the Figure 1. The wizard allows multiple projects to be defined. Each project should define one information extraction processing task. User is able to define multiple rules per project. Every rule consists of (1) metadata, (2) lexical cues with functional targets and (3) syntactic rules. As the rules are made, they are store on the file system as a set of files that describe user selections and crafted rules. The rules follow the recipe of necessary information for information extraction. The recipe can be seen on Figure 2. In the wizard controlled and uncontrolled string type of data were merged into the single data extraction data type.
+
+![Storyboard of TabInOut](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/WorkFlowTabInOut.png)
+**Figure 1:** Wizard storyboard
+
+We will explain in more details mechanism of creating and storing the rules by walk through the views of the wizard.
 
 Older version of user guide can be found of the following link:
 [User Guide](https://github.com/nikolamilosevic86/WIET---Wizard-for-Information-Extraction-from-Tables/blob/master/WIETGuide.pdf)
