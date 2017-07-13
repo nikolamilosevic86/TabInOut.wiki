@@ -44,5 +44,12 @@ The flow of the wizard views is presented in the Figure 1. The wizard allows mul
 
 We will explain in more details mechanism of creating and storing the rules by walk through the views of the wizard.
 
+***
+![Figure 2: Information that need to be defined for information extraction task for each value type](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/WizardWorkflowComplete.png)
+**Figure 2:** Information that need to be defined for information extraction task for each value type
+***
+
+
+# Older version
 Older version of user guide can be found of the following link:
 [User Guide](https://github.com/nikolamilosevic86/WIET---Wizard-for-Information-Extraction-from-Tables/blob/master/WIETGuide.pdf)
