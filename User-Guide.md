@@ -37,6 +37,7 @@ The flow of the wizard views is presented in the Figure 1. The wizard allows mul
 ***
 
 ![Storyboard of TabInOut](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/WorkFlowTabInOut.png)
+
 **Figure 1:** Wizard storyboard
 
 ***
@@ -46,21 +47,25 @@ We will explain in more details mechanism of creating and storing the rules by w
 
 ***
 ![Figure 2: Information that need to be defined for information extraction task for each value type](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/WizardWorkflowComplete.png)
+
 **Figure 2:** Information that need to be defined for information extraction task for each value type
 ***
 On the Figure 3 is presented the project view, which is the first view of the wizard. The purpose of this screen is for user to choose either he/she wants to define a new project or load and continue developing rules for some previously defined project.
 ***
 ![Figure 3: Project view in wizard](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/Screen1.png)
+
 **Figure 3:** Project view in wizard
 ***
 On the Figure 4 is presented the main rule screen. On this screen user can add, edit, delete or rearrange the rules for information extraction. Rules are applied in the order they are ordered in this view. Therefore, rearranging may be in certain situations necessary. Also in this screen user can clear up the table there the extracted information is stored (Clear DB Table button) or configure database which will be used (Configure Database button), which will open the screen presented on Figure 5. On database configuration screen user should define host name, port number, username, password of the database and the name of the database.
 
 ***
 ![Figure 4: Main rule screen](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/Screen2.png)
+
 **Figure 4:** Main rule screen
 ***
 ***
 ![Figure 5: Database settings screen](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/Screen7.png)
+
 **Figure 5:** Database settings screen
 ***
 
@@ -78,6 +83,7 @@ In case semantic resource is used for defining cues, the processing is executed 
 The output of the Wizard is database table in the same database that was used for input. The table contains PMC number of document and Table order, so the table can be unambiguously identified. Further, table contains name of the information class. Value option is retrieved from the explanations in syntactic rules. Source is information that further defines the value. In case information class was defined in stub or super-row, header is stored in source attribute; otherwise stub value is stored in this attribute. Value attribute contains extracted value. Unit is used only with numerical information for storing unit. Cue rule and syntactic rule are field manly used for debugging storing the name of the rules that extracted given information.
 ***
 ![Database table of the output](https://github.com/nikolamilosevic86/TabInOut/blob/master/Screenshots/OutputTable.png)
+
 Database table of the output
 ***
 
