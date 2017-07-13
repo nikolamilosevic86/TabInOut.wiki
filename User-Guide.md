@@ -17,7 +17,9 @@ Python 2.7
 * TableAnnotator
 * MetaMap
 * WIET
+
 The program pipeline should include the following:
+
 1. Collecting documents in one folder
 2. Create database using TableAnnotator/DataBaseFileDrugs.sql
 3. Running TableAnnotator over the files
@@ -25,6 +27,7 @@ The program pipeline should include the following:
 5. Running UMLS annotation using TableAnnotator/src/Annotation/MetaMapAnnotationMain.java
 6. Developing extraction rules using WIET
 7. Running WIET
+
 The pipeline facilitates information extraction process from PMC or DailyMed XML documents to the final stage when the information is extracted and stored in the database in the structured format that can be easily queried.
 
 
